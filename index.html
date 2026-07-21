@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart EV Charging Station</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚡ Smart EV Charging Station</h1>
+
+<p>Calculate charging time and cost instantly.</p>
+
+<div class="card">
+
+<label>Owner Name</label>
+<input type="text" id="owner" placeholder="Enter Owner Name">
+
+<label>Vehicle Name</label>
+<input type="text" id="vehicle" placeholder="Enter Vehicle Name">
+
+<label>Battery Capacity (kWh)</label>
+<input type="number" id="capacity" placeholder="60">
+
+<label>Current Battery (%)</label>
+<input type="number" id="current" placeholder="35">
+
+<label>Target Battery (%)</label>
+<input type="number" id="target" placeholder="90">
+
+<label>Charger Power (kW)</label>
+<select id="charger">
+<option value="7">7 kW</option>
+<option value="22">22 kW</option>
+<option value="50">50 kW Fast Charger</option>
+</select>
+
+<button onclick="calculate()">Calculate</button>
+
+</div>
+
+<div class="result">
+
+<h2>Charging Report</h2>
+
+<p>⚡ Energy Needed:
+<span id="energy">0</span> kWh</p>
+
+<p>⏱ Charging Time:
+<span id="time">0</span> Hours</p>
+
+<p>💰 Charging Cost:
+<span id="cost">0</span> Tk</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
